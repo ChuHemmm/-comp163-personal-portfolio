@@ -1,2 +1,8 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+git add ChuHemmingway_assignment_3.py
+git commit -m "Initial portfolio with test data from Part 1"
+git commit -m "Update personal information with real data" 
+git commit -m "Add real academic data and course information" 
+git commit -m "Add personal budget and contact information" 
+
